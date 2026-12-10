@@ -1,0 +1,7 @@
+services:
+  flights:
+    build: .
+    image: flights-rest-api:1.0
+    container_name: flights-compose
+    ports:
+      - "127.0.0.1:8080:8080"
